@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: #f4f0ff;
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+.app-shell {
+    min-height: 100vh;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    padding: 18px;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(91, 60, 153, 0.12);
+}
+
+.nav-bar a {
+    padding: 10px 18px;
+    color: #5b3c99;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-bar a:hover {
+    background: #eee7ff;
+}
+
+.page-content {
+    padding: 30px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.container h1 {
+    margin-top: 0;
+    color: #5b3c99;
+}
+
+.container input {
+    width: calc(50% - 7px);
+    margin: 8px 3px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.container button,
+.counter-card button {
+    padding: 10px 16px;
+    margin: 5px;
+    background: #7952b3;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.container button:hover,
+.counter-card button:hover {
+    background: #5b3c99;
+}
+
+.container table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+.container th,
+.container td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.container th {
+    background: #f8f6fc;
+    color: #5b3c99;
+}
+
+.counter-card {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 35px;
+    background: #fff;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.counter-card h1 {
+    color: #5b3c99;
+}
+
+@media (max-width: 600px) {
+    .nav-bar {
+        flex-wrap: wrap;
+    }
+
+    .page-content {
+        padding: 15px;
+    }
+
+    .container,
+    .counter-card {
+        padding: 20px;
+    }
+
+    .container input {
+        width: 100%;
+        margin-inline: 0;
+    }
+
+    .container table {
+        display: block;
+        overflow-x: auto;
+    }
+}
